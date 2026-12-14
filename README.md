@@ -6,7 +6,7 @@ I go by **Deeen_Codes**. I’m a full-stack and Web3 engineer based in Abuja, Ni
 
 A coding agent has already paid for two failed tests. Should it get to pay for a third? That question led me to build [RetryToll](https://github.com/Tajudeeen/RetryToll). A lot of my work starts with a decision like that, especially when software can spend someone else’s money.
 
-[Portfolio](https://deeencode.vercel.app/) · [Project demos](https://www.youtube.com/channel/UCqrILDNPcxDnWPeqZHat4_A) · [X](https://x.com/Real_Tjayy) · [LinkedIn](https://www.linkedin.com/in/tajudeen-isah-052460246/)
+[Portfolio](https://deeencode.vercel.app/) · [Project demos](https://www.youtube.com/channel/UCqrILDNPcxDnWPeqZHat4_A) · [@Deeen_Codes](https://x.com/Deeen_Codes) · [LinkedIn](https://www.linkedin.com/in/tajudeen-isah-052460246/)
 
 <br clear="right">
 
