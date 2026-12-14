@@ -2,7 +2,7 @@
 
 # Hi, I’m Tajudeen Isah 👋
 
-I go by **Deeen**. I’m a full-stack and Web3 engineer based in Abuja, Nigeria.
+I go by **Deeen_Codes**. I’m a full-stack and Web3 engineer based in Abuja, Nigeria.
 
 A coding agent has already paid for two failed tests. Should it get to pay for a third? That question led me to build [RetryToll](https://github.com/Tajudeeen/RetryToll). A lot of my work starts with a decision like that, especially when software can spend someone else’s money.
 
